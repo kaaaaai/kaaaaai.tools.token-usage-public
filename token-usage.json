@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T07:58:03+08:00",
+  "generatedAt": "2026-11-28T20:36:59+08:00",
   "overview": {
-    "totalCost": 27139.558943,
-    "totalTokens": 62296443625,
-    "activeDays": 258,
-    "totalMessages": 264366,
+    "totalCost": 27139.848462,
+    "totalTokens": 62297003554,
+    "activeDays": 259,
+    "totalMessages": 264388,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-11-28T07:58:03+08:00"
+    "lastUpdated": "2026-11-28T20:36:59+08:00"
   },
   "models": [
     {
@@ -131,14 +131,14 @@
       "client": "pi",
       "provider": "openai-codex",
       "model": "gpt-6-sol",
-      "inputTokens": 36831917,
-      "outputTokens": 3535768,
-      "cacheReadTokens": 1865044352,
+      "inputTokens": 36870604,
+      "outputTokens": 3539851,
+      "cacheReadTokens": 1865345920,
       "cacheWriteTokens": 0,
       "reasoningTokens": 0,
-      "totalTokens": 1905412037,
-      "totalCost": 482.030384,
-      "messageCount": 11178
+      "totalTokens": 1905756375,
+      "totalCost": 482.208902,
+      "messageCount": 11191
     },
     {
       "client": "pi",
@@ -248,14 +248,14 @@
       "client": "codex",
       "provider": "openai",
       "model": "gpt-6-sol",
-      "inputTokens": 8265044,
-      "outputTokens": 1164266,
-      "cacheReadTokens": 556677248,
+      "inputTokens": 8295336,
+      "outputTokens": 1165629,
+      "cacheReadTokens": 556861184,
       "cacheWriteTokens": 0,
       "reasoningTokens": 449556,
-      "totalTokens": 566556114,
-      "totalCost": 144.003756,
-      "messageCount": 4409
+      "totalTokens": 566771705,
+      "totalCost": 144.114757,
+      "messageCount": 4418
     },
     {
       "client": "pi",
@@ -2209,6 +2209,12 @@
       "tokens": 345810,
       "cost": 0.172265,
       "messages": 9
+    },
+    {
+      "date": "2026-11-28",
+      "tokens": 559929,
+      "cost": 0.289519,
+      "messages": 22
     }
   ],
   "dailyModels": {
@@ -4613,8 +4619,8 @@
         "totalTokens": 642751789,
         "totalCost": 173.264213,
         "models": {
-          "gpt-6-luna": 41620,
           "gpt-6-sol": 289389969,
+          "gpt-6-luna": 41620,
           "claude-opus-5-5": 347428279,
           "gpt-5.6-sol": 4335155,
           "deepseek-v4.1-flash-1017": 1556766
@@ -4757,6 +4763,14 @@
         "totalCost": 0.172265,
         "models": {
           "gpt-6.1-sol": 345810
+        }
+      },
+      {
+        "date": "2026-11-28",
+        "totalTokens": 559929,
+        "totalCost": 0.289519,
+        "models": {
+          "gpt-6-sol": 559929
         }
       }
     ]
