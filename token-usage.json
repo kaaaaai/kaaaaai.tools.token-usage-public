@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:00:15+08:00",
+  "generatedAt": "2026-12-04T21:18:45+08:00",
   "overview": {
     "totalCost": 27747.654757,
     "totalTokens": 64007245941,
     "activeDays": 262,
     "totalMessages": 272033,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-12-04T20:00:15+08:00"
+    "lastUpdated": "2026-12-04T21:18:45+08:00"
   },
   "models": [
     {
