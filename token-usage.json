@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:00:12+08:00",
+  "generatedAt": "2026-12-04T20:00:15+08:00",
   "overview": {
-    "totalCost": 27734.182728,
-    "totalTokens": 63990022425,
+    "totalCost": 27747.654757,
+    "totalTokens": 64007245941,
     "activeDays": 262,
-    "totalMessages": 271961,
+    "totalMessages": 272033,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-12-04T18:00:12+08:00"
+    "lastUpdated": "2026-12-04T20:00:15+08:00"
   },
   "models": [
     {
@@ -157,14 +157,14 @@
       "client": "pi",
       "provider": "google",
       "model": "gemini-4-neon",
-      "inputTokens": 86791634,
-      "outputTokens": 1200529,
-      "cacheReadTokens": 362037841,
+      "inputTokens": 91101749,
+      "outputTokens": 1222625,
+      "cacheReadTokens": 368478036,
       "cacheWriteTokens": 0,
       "reasoningTokens": 0,
-      "totalTokens": 450030004,
-      "totalCost": 332.688514,
-      "messageCount": 1217
+      "totalTokens": 460802410,
+      "totalCost": 346.916329,
+      "messageCount": 1246
     },
     {
       "client": "pi",
@@ -274,14 +274,14 @@
       "client": "pi",
       "provider": "llm-proxy-v1",
       "model": "gpt-6-sol",
-      "inputTokens": 9795,
-      "outputTokens": 972175,
-      "cacheReadTokens": 463057190,
-      "cacheWriteTokens": 19478796,
+      "inputTokens": 9924,
+      "outputTokens": 981941,
+      "cacheReadTokens": 468643661,
+      "cacheWriteTokens": 20333540,
       "reasoningTokens": 0,
-      "totalTokens": 483517956,
-      "totalCost": 151.049768,
-      "messageCount": 2788
+      "totalTokens": 489969066,
+      "totalCost": 154.40184,
+      "messageCount": 2831
     },
     {
       "client": "pi",
@@ -293,7 +293,7 @@
       "cacheWriteTokens": 0,
       "reasoningTokens": 0,
       "totalTokens": 4204503909,
-      "totalCost": 88.823315,
+      "totalCost": 84.715457,
       "messageCount": 14369
     },
     {
@@ -2226,26 +2226,26 @@
     {
       "date": "2026-12-01",
       "tokens": 393121770,
-      "cost": 169.707667,
+      "cost": 168.553703,
       "messages": 1553
     },
     {
       "date": "2026-12-02",
       "tokens": 527895619,
-      "cost": 173.487156,
+      "cost": 172.167675,
       "messages": 2626
     },
     {
       "date": "2026-12-03",
       "tokens": 566033986,
-      "cost": 182.453588,
+      "cost": 181.410898,
       "messages": 2396
     },
     {
       "date": "2026-12-04",
-      "tokens": 206313306,
-      "cost": 68.85812,
-      "messages": 1007
+      "tokens": 223536822,
+      "cost": 85.846284,
+      "messages": 1079
     }
   ],
   "dailyModels": {
@@ -4800,7 +4800,7 @@
       {
         "date": "2026-12-01",
         "totalTokens": 393121770,
-        "totalCost": 169.707667,
+        "totalCost": 168.553703,
         "models": {
           "gpt-6-sol": 106775684,
           "gemini-4-neon": 190351454,
@@ -4811,33 +4811,33 @@
       {
         "date": "2026-12-02",
         "totalTokens": 527895619,
-        "totalCost": 173.487156,
+        "totalCost": 172.167675,
         "models": {
-          "codex-auto-review": 3536919,
-          "gemini-4-neon": 88011003,
           "deepseek-v4.1-flash-1017": 130641675,
-          "gpt-6-sol": 305706022
+          "gpt-6-sol": 305706022,
+          "gemini-4-neon": 88011003,
+          "codex-auto-review": 3536919
         }
       },
       {
         "date": "2026-12-03",
         "totalTokens": 566033986,
-        "totalCost": 182.453588,
+        "totalCost": 181.410898,
         "models": {
+          "codex-auto-review": 897734,
           "gpt-6-sol": 264156075,
-          "gemini-4-neon": 138446452,
           "deepseek-v4.1-flash-1017": 162533725,
-          "codex-auto-review": 897734
+          "gemini-4-neon": 138446452
         }
       },
       {
         "date": "2026-12-04",
-        "totalTokens": 206313306,
-        "totalCost": 68.85812,
+        "totalTokens": 223536822,
+        "totalCost": 85.846284,
         "models": {
-          "gpt-6-sol": 127073806,
-          "gemini-4-neon": 33221095,
-          "deepseek-v4.1-flash-1017": 46018405
+          "gpt-6-sol": 133524916,
+          "deepseek-v4.1-flash-1017": 46018405,
+          "gemini-4-neon": 43993501
         }
       }
     ]
