@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:00:13+08:00",
+  "generatedAt": "2026-12-05T07:51:14+08:00",
   "overview": {
-    "totalCost": 27760.46769,
-    "totalTokens": 64059072023,
-    "activeDays": 262,
-    "totalMessages": 272215,
+    "totalCost": 27763.690827,
+    "totalTokens": 64069651429,
+    "activeDays": 263,
+    "totalMessages": 272320,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-12-04T22:00:13+08:00"
+    "lastUpdated": "2026-12-05T07:51:14+08:00"
   },
   "models": [
     {
@@ -248,14 +248,14 @@
       "client": "codex",
       "provider": "openai",
       "model": "gpt-6-sol",
-      "inputTokens": 10594263,
-      "outputTokens": 1459927,
-      "cacheReadTokens": 653903104,
+      "inputTokens": 10883983,
+      "outputTokens": 1478330,
+      "cacheReadTokens": 663162240,
       "cacheWriteTokens": 0,
-      "reasoningTokens": 572482,
-      "totalTokens": 666529776,
-      "totalCost": 172.293235,
-      "messageCount": 5141
+      "reasoningTokens": 573964,
+      "totalTokens": 676098517,
+      "totalCost": 174.923352,
+      "messageCount": 5219
     },
     {
       "client": "codex",
@@ -481,6 +481,19 @@
     {
       "client": "codex",
       "provider": "openai",
+      "model": "codex-auto-review",
+      "inputTokens": 2795260,
+      "outputTokens": 49369,
+      "cacheReadTokens": 16444032,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 22802,
+      "totalTokens": 19311463,
+      "totalCost": 6.845981,
+      "messageCount": 481
+    },
+    {
+      "client": "codex",
+      "provider": "openai",
       "model": "gpt-5.6-luna",
       "inputTokens": 6743287,
       "outputTokens": 714044,
@@ -494,28 +507,15 @@
     {
       "client": "codex",
       "provider": "openai",
-      "model": "codex-auto-review",
-      "inputTokens": 2732219,
-      "outputTokens": 47688,
-      "cacheReadTokens": 16141696,
-      "cacheWriteTokens": 0,
-      "reasoningTokens": 21762,
-      "totalTokens": 18943365,
-      "totalCost": 6.443332,
-      "messageCount": 470
-    },
-    {
-      "client": "codex",
-      "provider": "openai",
       "model": "gpt-6.1-sol",
-      "inputTokens": 435910,
-      "outputTokens": 25863,
-      "cacheReadTokens": 9997824,
+      "inputTokens": 492860,
+      "outputTokens": 27616,
+      "cacheReadTokens": 10581632,
       "cacheWriteTokens": 0,
-      "reasoningTokens": 590,
-      "totalTokens": 10460187,
-      "totalCost": 2.136325,
-      "messageCount": 82
+      "reasoningTokens": 646,
+      "totalTokens": 11102754,
+      "totalCost": 2.326696,
+      "messageCount": 98
     },
     {
       "client": "pi",
@@ -2243,9 +2243,15 @@
     },
     {
       "date": "2026-12-04",
-      "tokens": 275362904,
-      "cost": 98.659217,
-      "messages": 1261
+      "tokens": 283920684,
+      "cost": 101.122786,
+      "messages": 1351
+    },
+    {
+      "date": "2026-12-05",
+      "tokens": 2021626,
+      "cost": 0.759568,
+      "messages": 15
     }
   ],
   "dailyModels": {
@@ -4651,8 +4657,8 @@
         "totalTokens": 642751789,
         "totalCost": 173.264213,
         "models": {
-          "gpt-6-luna": 41620,
           "gpt-6-sol": 289389969,
+          "gpt-6-luna": 41620,
           "claude-opus-5-5": 347428279,
           "gpt-5.6-sol": 4335155,
           "deepseek-v4.1-flash-1017": 1556766
@@ -4832,12 +4838,23 @@
       },
       {
         "date": "2026-12-04",
-        "totalTokens": 275362904,
-        "totalCost": 98.659217,
+        "totalTokens": 283920684,
+        "totalCost": 101.122786,
         "models": {
+          "gpt-6-sol": 162343136,
+          "codex-auto-review": 329974,
+          "gpt-6.1-sol": 642567,
           "deepseek-v4.1-flash-1017": 65013116,
-          "gpt-6-sol": 154757897,
           "gemini-4-neon": 55591891
+        }
+      },
+      {
+        "date": "2026-12-05",
+        "totalTokens": 2021626,
+        "totalCost": 0.759568,
+        "models": {
+          "codex-auto-review": 38124,
+          "gpt-6-sol": 1983502
         }
       }
     ]
