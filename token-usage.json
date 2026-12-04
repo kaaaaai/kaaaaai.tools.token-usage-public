@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:00:17+08:00",
+  "generatedAt": "2026-12-04T18:00:12+08:00",
   "overview": {
-    "totalCost": 27714.942597,
-    "totalTokens": 63933720663,
+    "totalCost": 27734.182728,
+    "totalTokens": 63990022425,
     "activeDays": 262,
-    "totalMessages": 271755,
+    "totalMessages": 271961,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-12-04T16:00:17+08:00"
+    "lastUpdated": "2026-12-04T18:00:12+08:00"
   },
   "models": [
     {
@@ -157,14 +157,14 @@
       "client": "pi",
       "provider": "google",
       "model": "gemini-4-neon",
-      "inputTokens": 84104833,
-      "outputTokens": 1161620,
-      "cacheReadTokens": 347445492,
+      "inputTokens": 86791634,
+      "outputTokens": 1200529,
+      "cacheReadTokens": 362037841,
       "cacheWriteTokens": 0,
       "reasoningTokens": 0,
-      "totalTokens": 432711945,
-      "totalCost": 321.855624,
-      "messageCount": 1172
+      "totalTokens": 450030004,
+      "totalCost": 332.688514,
+      "messageCount": 1217
     },
     {
       "client": "pi",
@@ -274,27 +274,27 @@
       "client": "pi",
       "provider": "llm-proxy-v1",
       "model": "gpt-6-sol",
-      "inputTokens": 8978,
-      "outputTokens": 939717,
-      "cacheReadTokens": 437812498,
-      "cacheWriteTokens": 18469187,
+      "inputTokens": 9795,
+      "outputTokens": 972175,
+      "cacheReadTokens": 463057190,
+      "cacheWriteTokens": 19478796,
       "reasoningTokens": 0,
-      "totalTokens": 457230380,
-      "totalCost": 143.150593,
-      "messageCount": 2646
+      "totalTokens": 483517956,
+      "totalCost": 151.049768,
+      "messageCount": 2788
     },
     {
       "client": "pi",
       "provider": "llm-proxy-v2",
       "model": "deepseek-v4.1-flash-1017",
-      "inputTokens": 185159874,
-      "outputTokens": 7309380,
-      "cacheReadTokens": 3999338528,
+      "inputTokens": 186526971,
+      "outputTokens": 7334474,
+      "cacheReadTokens": 4010642464,
       "cacheWriteTokens": 0,
       "reasoningTokens": 0,
-      "totalTokens": 4191807782,
-      "totalCost": 88.315249,
-      "messageCount": 14350
+      "totalTokens": 4204503909,
+      "totalCost": 88.823315,
+      "messageCount": 14369
     },
     {
       "client": "codex",
@@ -2243,9 +2243,9 @@
     },
     {
       "date": "2026-12-04",
-      "tokens": 150011544,
-      "cost": 49.617989,
-      "messages": 801
+      "tokens": 206313306,
+      "cost": 68.85812,
+      "messages": 1007
     }
   ],
   "dailyModels": {
@@ -4802,10 +4802,10 @@
         "totalTokens": 393121770,
         "totalCost": 169.707667,
         "models": {
-          "codex-auto-review": 164930,
           "gpt-6-sol": 106775684,
+          "gemini-4-neon": 190351454,
           "deepseek-v4.1-flash-1017": 95829702,
-          "gemini-4-neon": 190351454
+          "codex-auto-review": 164930
         }
       },
       {
@@ -4813,10 +4813,10 @@
         "totalTokens": 527895619,
         "totalCost": 173.487156,
         "models": {
-          "gpt-6-sol": 305706022,
           "codex-auto-review": 3536919,
           "gemini-4-neon": 88011003,
-          "deepseek-v4.1-flash-1017": 130641675
+          "deepseek-v4.1-flash-1017": 130641675,
+          "gpt-6-sol": 305706022
         }
       },
       {
@@ -4825,19 +4825,19 @@
         "totalCost": 182.453588,
         "models": {
           "gpt-6-sol": 264156075,
+          "gemini-4-neon": 138446452,
           "deepseek-v4.1-flash-1017": 162533725,
-          "codex-auto-review": 897734,
-          "gemini-4-neon": 138446452
+          "codex-auto-review": 897734
         }
       },
       {
         "date": "2026-12-04",
-        "totalTokens": 150011544,
-        "totalCost": 49.617989,
+        "totalTokens": 206313306,
+        "totalCost": 68.85812,
         "models": {
-          "gpt-6-sol": 100786230,
-          "gemini-4-neon": 15903036,
-          "deepseek-v4.1-flash-1017": 33322278
+          "gpt-6-sol": 127073806,
+          "gemini-4-neon": 33221095,
+          "deepseek-v4.1-flash-1017": 46018405
         }
       }
     ]
