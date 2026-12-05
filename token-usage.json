@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T10:00:13+08:00",
+  "generatedAt": "2026-12-05T12:00:15+08:00",
   "overview": {
     "totalCost": 27764.931484,
     "totalTokens": 64074850762,
     "activeDays": 263,
     "totalMessages": 272359,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-12-05T10:00:13+08:00"
+    "lastUpdated": "2026-12-05T12:00:15+08:00"
   },
   "models": [
     {
@@ -4819,10 +4819,10 @@
         "totalTokens": 527895619,
         "totalCost": 172.167675,
         "models": {
-          "deepseek-v4.1-flash-1017": 130641675,
           "gpt-6-sol": 305706022,
           "gemini-4-neon": 88011003,
-          "codex-auto-review": 3536919
+          "codex-auto-review": 3536919,
+          "deepseek-v4.1-flash-1017": 130641675
         }
       },
       {
@@ -4830,10 +4830,10 @@
         "totalTokens": 566033986,
         "totalCost": 181.410898,
         "models": {
-          "gpt-6-sol": 264156075,
-          "gemini-4-neon": 138446452,
           "codex-auto-review": 897734,
-          "deepseek-v4.1-flash-1017": 162533725
+          "gemini-4-neon": 138446452,
+          "deepseek-v4.1-flash-1017": 162533725,
+          "gpt-6-sol": 264156075
         }
       },
       {
