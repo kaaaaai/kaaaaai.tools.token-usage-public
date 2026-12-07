@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T20:00:16+08:00",
+  "generatedAt": "2026-12-07T22:00:12+08:00",
   "overview": {
     "totalCost": 30182.007549,
     "totalTokens": 70082101338,
     "activeDays": 276,
     "totalMessages": 299317,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-12-07T20:00:16+08:00"
+    "lastUpdated": "2026-12-07T22:00:12+08:00"
   },
   "models": [
     {
@@ -5086,10 +5086,10 @@
         "totalTokens": 393121770,
         "totalCost": 168.553703,
         "models": {
-          "deepseek-v4.1-flash-1017": 95829702,
-          "gemini-4-neon": 190351454,
           "gpt-6-sol": 106775684,
-          "codex-auto-review": 164930
+          "deepseek-v4.1-flash-1017": 95829702,
+          "codex-auto-review": 164930,
+          "gemini-4-neon": 190351454
         }
       },
       {
@@ -5097,9 +5097,9 @@
         "totalTokens": 527895619,
         "totalCost": 172.167675,
         "models": {
-          "deepseek-v4.1-flash-1017": 130641675,
-          "gpt-6-sol": 305706022,
           "codex-auto-review": 3536919,
+          "gpt-6-sol": 305706022,
+          "deepseek-v4.1-flash-1017": 130641675,
           "gemini-4-neon": 88011003
         }
       },
@@ -5108,10 +5108,10 @@
         "totalTokens": 566033986,
         "totalCost": 181.410898,
         "models": {
-          "deepseek-v4.1-flash-1017": 162533725,
           "gpt-6-sol": 264156075,
+          "gemini-4-neon": 138446452,
           "codex-auto-review": 897734,
-          "gemini-4-neon": 138446452
+          "deepseek-v4.1-flash-1017": 162533725
         }
       },
       {
@@ -5122,8 +5122,8 @@
           "gpt-6.1-sol": 642567,
           "gpt-6-sol": 162343136,
           "codex-auto-review": 329974,
-          "gemini-4-neon": 55591891,
-          "deepseek-v4.1-flash-1017": 65013116
+          "deepseek-v4.1-flash-1017": 65013116,
+          "gemini-4-neon": 55591891
         }
       },
       {
@@ -5154,9 +5154,9 @@
         "models": {
           "gpt-6-sol": 245591692,
           "gemini-4-neon": 68581778,
+          "kimi-k3.1-pro": 141270,
           "codex-auto-review": 473590,
-          "deepseek-v4.1-flash-1017": 184286219,
-          "kimi-k3.1-pro": 141270
+          "deepseek-v4.1-flash-1017": 184286219
         }
       }
     ]
