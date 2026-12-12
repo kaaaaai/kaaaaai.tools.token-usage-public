@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T20:15:58+08:00",
+  "generatedAt": "2026-12-12T22:00:14+08:00",
   "overview": {
-    "totalCost": 31050.042723,
+    "totalCost": 31050.042724,
     "totalTokens": 72294503637,
     "activeDays": 281,
     "totalMessages": 307382,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-12-12T20:15:58+08:00"
+    "lastUpdated": "2026-12-12T22:00:14+08:00"
   },
   "models": [
     {
@@ -189,7 +189,7 @@
       "cacheWriteTokens": 51019108,
       "reasoningTokens": 0,
       "totalTokens": 1600932680,
-      "totalCost": 490.539614,
+      "totalCost": 490.539615,
       "messageCount": 9397
     },
     {
@@ -2437,7 +2437,7 @@
     {
       "date": "2026-12-10",
       "tokens": 314462294,
-      "cost": 119.84393,
+      "cost": 119.843931,
       "messages": 1193
     },
     {
@@ -5144,9 +5144,9 @@
         "totalTokens": 391375929,
         "totalCost": 167.838441,
         "models": {
+          "deepseek-v4.1-flash-1017": 95829702,
           "gpt-6-sol": 105194773,
-          "gemini-4-neon": 190351454,
-          "deepseek-v4.1-flash-1017": 95829702
+          "gemini-4-neon": 190351454
         }
       },
       {
@@ -5155,8 +5155,8 @@
         "totalCost": 182.083717,
         "models": {
           "codex-auto-review": 3536919,
-          "gpt-6-sol": 337859079,
           "deepseek-v4.1-flash-1017": 130641675,
+          "gpt-6-sol": 337859079,
           "gemini-4-neon": 88011003
         }
       },
@@ -5165,8 +5165,8 @@
         "totalTokens": 1116941956,
         "totalCost": 372.64949,
         "models": {
-          "gpt-6-sol": 429860595,
           "deepseek-v4.1-flash-1017": 363044354,
+          "gpt-6-sol": 429860595,
           "codex-auto-review": 897734,
           "gemini-4-neon": 323139273
         }
@@ -5178,8 +5178,8 @@
         "models": {
           "gpt-6.1-sol": 582835,
           "gpt-6-sol": 170219757,
-          "gemini-4-neon": 145760883,
-          "deepseek-v4.1-flash-1017": 103101497
+          "deepseek-v4.1-flash-1017": 103101497,
+          "gemini-4-neon": 145760883
         }
       },
       {
@@ -5208,13 +5208,13 @@
         "totalTokens": 738369609,
         "totalCost": 211.604216,
         "models": {
-          "deepseek-v4.1-flash-1017": 217036735,
-          "gemini-4-neon": 237795163,
+          "gpt-6-sol": 279733643,
           "codex-auto-review": 473590,
           "unknown": 4466,
-          "gpt-6-sol": 279733643,
-          "kimi-k3.1-pro": 141270,
-          "claude-opus-5-5-medium": 3184742
+          "gemini-4-neon": 237795163,
+          "claude-opus-5-5-medium": 3184742,
+          "deepseek-v4.1-flash-1017": 217036735,
+          "kimi-k3.1-pro": 141270
         }
       },
       {
@@ -5232,8 +5232,8 @@
         "totalTokens": 390928419,
         "totalCost": 192.794036,
         "models": {
-          "gpt-6-sol": 68333380,
           "gemini-4-neon": 293782311,
+          "gpt-6-sol": 68333380,
           "deepseek-v4.1-flash-1017": 28755688,
           "kimi-k3.1-pro": 57040
         }
@@ -5241,11 +5241,11 @@
       {
         "date": "2026-12-10",
         "totalTokens": 314462294,
-        "totalCost": 119.84393,
+        "totalCost": 119.843931,
         "models": {
-          "gpt-6-sol": 71182040,
           "gemini-4-neon": 182415450,
-          "deepseek-v4.1-flash-1017": 60864804
+          "deepseek-v4.1-flash-1017": 60864804,
+          "gpt-6-sol": 71182040
         }
       },
       {
@@ -5253,9 +5253,9 @@
         "totalTokens": 323399089,
         "totalCost": 113.862842,
         "models": {
+          "gemini-4-neon": 191524085,
           "gpt-6-sol": 79546164,
-          "deepseek-v4.1-flash-1017": 52328840,
-          "gemini-4-neon": 191524085
+          "deepseek-v4.1-flash-1017": 52328840
         }
       },
       {
@@ -5263,8 +5263,8 @@
         "totalTokens": 23321114,
         "totalCost": 5.665994,
         "models": {
-          "deepseek-v4.1-flash-1017": 12850001,
-          "gemini-4-neon": 10471113
+          "gemini-4-neon": 10471113,
+          "deepseek-v4.1-flash-1017": 12850001
         }
       }
     ]
