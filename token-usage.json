@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T12:00:16+08:00",
+  "generatedAt": "2026-12-12T13:59:47+08:00",
   "overview": {
     "totalCost": 31045.011257,
     "totalTokens": 72272039879,
     "activeDays": 281,
     "totalMessages": 307280,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-12-12T12:00:16+08:00"
+    "lastUpdated": "2026-12-12T13:59:47+08:00"
   },
   "models": [
     {
@@ -5176,8 +5176,8 @@
         "totalTokens": 419664972,
         "totalCost": 173.298075,
         "models": {
-          "gpt-6.1-sol": 582835,
           "gpt-6-sol": 170219757,
+          "gpt-6.1-sol": 582835,
           "gemini-4-neon": 145760883,
           "deepseek-v4.1-flash-1017": 103101497
         }
@@ -5187,8 +5187,8 @@
         "totalTokens": 29983649,
         "totalCost": 8.027703,
         "models": {
-          "gpt-6-sol": 27817397,
           "codex-auto-review": 849618,
+          "gpt-6-sol": 27817397,
           "gpt-6.1-sol": 1316634
         }
       },
