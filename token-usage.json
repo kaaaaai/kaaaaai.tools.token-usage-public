@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T22:00:14+08:00",
+  "generatedAt": "2026-12-13T07:52:09+08:00",
   "overview": {
-    "totalCost": 31050.042724,
-    "totalTokens": 72294503637,
-    "activeDays": 281,
-    "totalMessages": 307382,
+    "totalCost": 31038.353651,
+    "totalTokens": 72250513589,
+    "activeDays": 280,
+    "totalMessages": 307020,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-12-12T22:00:14+08:00"
+    "lastUpdated": "2026-12-13T07:52:09+08:00"
   },
   "models": [
     {
@@ -193,19 +193,6 @@
       "messageCount": 9397
     },
     {
-      "client": "codex",
-      "provider": "openai",
-      "model": "gpt-6-sol",
-      "inputTokens": 17013740,
-      "outputTokens": 2037437,
-      "cacheReadTokens": 955534976,
-      "cacheWriteTokens": 0,
-      "reasoningTokens": 796384,
-      "totalTokens": 975382537,
-      "totalCost": 253.472681,
-      "messageCount": 7411
-    },
-    {
       "client": "pi",
       "provider": "anthropic",
       "model": "claude-opus-4-8",
@@ -230,6 +217,19 @@
       "totalTokens": 770565861,
       "totalCost": 246.406109,
       "messageCount": 4525
+    },
+    {
+      "client": "codex",
+      "provider": "openai",
+      "model": "gpt-6-sol",
+      "inputTokens": 16417964,
+      "outputTokens": 1997691,
+      "cacheReadTokens": 920794368,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 790354,
+      "totalTokens": 940000377,
+      "totalCost": 244.875248,
+      "messageCount": 7196
     },
     {
       "client": "claude",
@@ -534,14 +534,14 @@
       "client": "codex",
       "provider": "openai",
       "model": "codex-auto-review",
-      "inputTokens": 3052778,
-      "outputTokens": 55688,
-      "cacheReadTokens": 18030720,
+      "inputTokens": 2847460,
+      "outputTokens": 49998,
+      "cacheReadTokens": 16523520,
       "cacheWriteTokens": 0,
-      "reasoningTokens": 25420,
-      "totalTokens": 21164606,
-      "totalCost": 8.552871,
-      "messageCount": 537
+      "reasoningTokens": 22707,
+      "totalTokens": 19443685,
+      "totalCost": 7.071454,
+      "messageCount": 487
     },
     {
       "client": "codex",
@@ -560,14 +560,14 @@
       "client": "codex",
       "provider": "openai",
       "model": "gpt-6.1-sol",
-      "inputTokens": 941617,
-      "outputTokens": 62675,
-      "cacheReadTokens": 17836672,
+      "inputTokens": 611319,
+      "outputTokens": 33982,
+      "cacheReadTokens": 11309696,
       "cacheWriteTokens": 0,
-      "reasoningTokens": 1727,
-      "totalTokens": 18842691,
-      "totalCost": 4.311114,
-      "messageCount": 213
+      "reasoningTokens": 727,
+      "totalTokens": 11955724,
+      "totalCost": 2.700891,
+      "messageCount": 116
     },
     {
       "client": "antigravity-cli",
@@ -2400,21 +2400,15 @@
     },
     {
       "date": "2026-12-04",
-      "tokens": 419664972,
-      "cost": 173.298075,
-      "messages": 1735
-    },
-    {
-      "date": "2026-12-05",
-      "tokens": 29983649,
-      "cost": 8.027703,
-      "messages": 214
+      "tokens": 411517374,
+      "cost": 171.232196,
+      "messages": 1658
     },
     {
       "date": "2026-12-06",
-      "tokens": 9736244,
-      "cost": 5.024848,
-      "messages": 222
+      "tokens": 3877443,
+      "cost": 3.429357,
+      "messages": 151
     },
     {
       "date": "2026-12-07",
@@ -5173,34 +5167,23 @@
       },
       {
         "date": "2026-12-04",
-        "totalTokens": 419664972,
-        "totalCost": 173.298075,
+        "totalTokens": 411517374,
+        "totalCost": 171.232196,
         "models": {
-          "gpt-6.1-sol": 582835,
-          "gpt-6-sol": 170219757,
           "deepseek-v4.1-flash-1017": 103101497,
-          "gemini-4-neon": 145760883
-        }
-      },
-      {
-        "date": "2026-12-05",
-        "totalTokens": 29983649,
-        "totalCost": 8.027703,
-        "models": {
-          "gpt-6-sol": 27817397,
-          "codex-auto-review": 849618,
-          "gpt-6.1-sol": 1316634
+          "gemini-4-neon": 145760883,
+          "gpt-6-sol": 162654994
         }
       },
       {
         "date": "2026-12-06",
-        "totalTokens": 9736244,
-        "totalCost": 5.024848,
+        "totalTokens": 3877443,
+        "totalCost": 3.429357,
         "models": {
           "gpt-6-sol": 2594858,
-          "codex-auto-review": 963741,
+          "codex-auto-review": 92438,
           "gpt-6-astra": 955704,
-          "gpt-6.1-sol": 5221941
+          "gpt-6.1-sol": 234443
         }
       },
       {
