@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T18:23:34.167788+00:00",
+  "generatedAt": "2026-12-13T18:38:05.762020+00:00",
   "counts": {
     "book": 363,
-    "movie": 1623,
+    "movie": 1624,
     "music": 9,
     "game": 17
   },
@@ -27744,6 +27744,20 @@
         "comment": "",
         "tags": "",
         "star_time": ""
+      },
+      {
+        "id": "1307106",
+        "title": "无间道2",
+        "intro": "",
+        "poster": "https://res.cloudinary.com/clawvox/image/upload/v1797187085/blog/douban/movie/1307106.jpg",
+        "pubdate": "2003-10-17(中国大陆)",
+        "url": "https://movie.douban.com/subject/1307106/",
+        "rating": "8.8",
+        "genres": "剧情,惊悚,犯罪",
+        "star": "5",
+        "comment": "补录。好看。",
+        "tags": "",
+        "star_time": "2026-12-13 12:47:00"
       },
       {
         "id": "36691620",
