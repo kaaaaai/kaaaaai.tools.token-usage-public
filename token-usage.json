@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T14:00:14+08:00",
+  "generatedAt": "2026-12-13T15:24:25+08:00",
   "overview": {
-    "totalCost": 31038.353651,
-    "totalTokens": 72250513589,
+    "totalCost": 31038.457479,
+    "totalTokens": 72250590631,
     "activeDays": 280,
-    "totalMessages": 307020,
+    "totalMessages": 307022,
     "favoriteModel": "claude-opus-5",
-    "lastUpdated": "2026-12-13T14:00:14+08:00"
+    "lastUpdated": "2026-12-13T15:24:25+08:00"
   },
   "models": [
     {
@@ -388,6 +388,19 @@
       "messageCount": 1780
     },
     {
+      "client": "codex",
+      "provider": "openai",
+      "model": "gpt-6-astra",
+      "inputTokens": 973260,
+      "outputTokens": 70196,
+      "cacheReadTokens": 37640064,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 10688,
+      "totalTokens": 38694208,
+      "totalCost": 46.34606,
+      "messageCount": 466
+    },
+    {
       "client": "pi",
       "provider": "llm-proxy-v2",
       "model": "deepseek-v4-pro-0813",
@@ -399,19 +412,6 @@
       "totalTokens": 399063302,
       "totalCost": 46.302503,
       "messageCount": 826
-    },
-    {
-      "client": "codex",
-      "provider": "openai",
-      "model": "gpt-6-astra",
-      "inputTokens": 972222,
-      "outputTokens": 69846,
-      "cacheReadTokens": 37564416,
-      "cacheWriteTokens": 0,
-      "reasoningTokens": 10682,
-      "totalTokens": 38617166,
-      "totalCost": 46.242232,
-      "messageCount": 464
     },
     {
       "client": "claude",
@@ -2406,9 +2406,9 @@
     },
     {
       "date": "2026-12-06",
-      "tokens": 3877443,
-      "cost": 3.429357,
-      "messages": 151
+      "tokens": 3954485,
+      "cost": 3.533185,
+      "messages": 153
     },
     {
       "date": "2026-12-07",
@@ -5177,12 +5177,12 @@
       },
       {
         "date": "2026-12-06",
-        "totalTokens": 3877443,
-        "totalCost": 3.429357,
+        "totalTokens": 3954485,
+        "totalCost": 3.533185,
         "models": {
-          "gpt-6-sol": 2594858,
+          "gpt-6-astra": 1032746,
           "codex-auto-review": 92438,
-          "gpt-6-astra": 955704,
+          "gpt-6-sol": 2594858,
           "gpt-6.1-sol": 234443
         }
       },
