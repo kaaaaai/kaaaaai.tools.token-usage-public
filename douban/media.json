@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T17:24:12.370031+00:00",
+  "generatedAt": "2026-12-20T12:58:08.612710+00:00",
   "counts": {
-    "book": 364,
-    "movie": 1625,
+    "book": 365,
+    "movie": 1626,
     "music": 9,
     "game": 17
   },
@@ -5090,6 +5090,20 @@
         "comment": "",
         "tags": "钱钟书,经典,中国文学",
         "star_time": "2014-01-27"
+      },
+      {
+        "id": "4160794",
+        "title": "多余的话",
+        "intro": "本书收录了瞿秋白烈士生前发表的多部文章。\n其中分为三部分，第一部分是《多余的话》，是瞿秋白在被敌人逮捕之后，在狱中写下的告别这个世界的文字，读来令人动容。\n第二部分是瞿秋白在年轻的生命中写下的对于生活的种种感想。\n第三部分，收录了瞿秋白读书生活中的作品。\n本书是对于瞿秋白烈士生前作品的一次回顾，反映了一个革命者是怎样走上革命道路又怎样成为中国最优秀的革命领导人的。",
+        "poster": "https://res.cloudinary.com/clawvox/image/upload/v1797771472/blog/douban/book/4160794.jpg",
+        "pubdate": "2009-11",
+        "url": "https://book.douban.com/subject/4160794/",
+        "rating": "8.5",
+        "genres": "",
+        "star": "4",
+        "comment": "很短很诚恳的短篇，尤其说文人雾里看花那段，很精确。",
+        "tags": "",
+        "star_time": "2026-12-20 19:57:57"
       },
       {
         "id": "26718544",
@@ -27758,6 +27772,20 @@
         "comment": "",
         "tags": "",
         "star_time": ""
+      },
+      {
+        "id": "36885904",
+        "title": "我演洛奇",
+        "intro": "",
+        "poster": "https://res.cloudinary.com/clawvox/image/upload/v1797771488/blog/douban/movie/36885904.jpg",
+        "pubdate": "2026-09-12(多伦多电影节)",
+        "url": "https://movie.douban.com/subject/36885904/",
+        "rating": "7.8",
+        "genres": "剧情,传记",
+        "star": "4",
+        "comment": "很鼓舞人心的传记电影",
+        "tags": "励志,真实事件改编",
+        "star_time": "2026-12-20 19:58:33"
       },
       {
         "id": "37854570",
