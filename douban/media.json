@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T12:58:08.612710+00:00",
+  "generatedAt": "2026-12-21T06:37:57.210528+00:00",
   "counts": {
     "book": 365,
-    "movie": 1626,
+    "movie": 1627,
     "music": 9,
     "game": 17
   },
@@ -27772,6 +27772,20 @@
         "comment": "",
         "tags": "",
         "star_time": ""
+      },
+      {
+        "id": "1295742",
+        "title": "洛奇",
+        "intro": "",
+        "poster": "https://res.cloudinary.com/clawvox/image/upload/v1797835076/blog/douban/movie/1295742.jpg",
+        "pubdate": "1976-12-03(美国)",
+        "url": "https://movie.douban.com/subject/1295742/",
+        "rating": "8.7",
+        "genres": "剧情,爱情,运动",
+        "star": "4",
+        "comment": "2026 年打卡，感觉这部电影仍然没有过时",
+        "tags": "信念,感人,温情",
+        "star_time": "2026-12-20 21:04:44"
       },
       {
         "id": "36885904",
