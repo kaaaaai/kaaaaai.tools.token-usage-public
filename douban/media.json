@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T06:37:57.210528+00:00",
+  "generatedAt": "2026-12-26T13:54:11.990280+00:00",
   "counts": {
     "book": 365,
-    "movie": 1627,
+    "movie": 1629,
     "music": 9,
     "game": 17
   },
@@ -27772,6 +27772,34 @@
         "comment": "",
         "tags": "",
         "star_time": ""
+      },
+      {
+        "id": "36707354",
+        "title": "永恒站",
+        "intro": "",
+        "poster": "https://res.cloudinary.com/clawvox/image/upload/v1798293239/blog/douban/movie/36707354.jpg",
+        "pubdate": "2025-12-24(中国大陆)",
+        "url": "https://movie.douban.com/subject/36707354/",
+        "rating": "7.2",
+        "genres": "剧情,喜剧,爱情",
+        "star": "3",
+        "comment": "感觉一般，编剧的想象力有限，天堂的样子如果一定要选个类型片的世界永生也太乏味了。",
+        "tags": "生活,婚姻,喜剧",
+        "star_time": "2026-12-26 19:53:10"
+      },
+      {
+        "id": "35902857",
+        "title": "完美的日子",
+        "intro": "",
+        "poster": "https://res.cloudinary.com/clawvox/image/upload/v1798293251/blog/douban/movie/35902857.jpg",
+        "pubdate": "2024-11-15(中国大陆)",
+        "url": "https://movie.douban.com/subject/35902857/",
+        "rating": "8.5",
+        "genres": "剧情",
+        "star": "4",
+        "comment": "挺好看的",
+        "tags": "剧情,经典",
+        "star_time": "2026-12-26 11:00:22"
       },
       {
         "id": "1295742",
