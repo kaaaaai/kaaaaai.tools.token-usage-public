@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:27:52.809110+00:00",
+  "generatedAt": "2027-01-01T17:49:27.332714+00:00",
   "counts": {
     "book": 366,
-    "movie": 1629,
+    "movie": 1630,
     "music": 9,
     "game": 17
   },
@@ -27786,6 +27786,20 @@
         "comment": "",
         "tags": "",
         "star_time": ""
+      },
+      {
+        "id": "34850550",
+        "title": "本日公休",
+        "intro": "",
+        "poster": "https://res.cloudinary.com/clawvox/image/upload/v1798825766/blog/douban/movie/34850550.jpg",
+        "pubdate": "2023-03-03(中国台湾)",
+        "url": "https://movie.douban.com/subject/34850550/",
+        "rating": "8.2",
+        "genres": "剧情",
+        "star": "4",
+        "comment": "",
+        "tags": "剧情,温情",
+        "star_time": "2027-01-01 18:13:04"
       },
       {
         "id": "36707354",
