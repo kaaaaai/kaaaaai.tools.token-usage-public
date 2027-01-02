@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T17:49:27.332714+00:00",
+  "generatedAt": "2027-01-02T16:42:42.003867+00:00",
   "counts": {
     "book": 366,
     "movie": 1630,
@@ -28311,7 +28311,7 @@
       },
       {
         "id": "35184766",
-        "title": "黑神话：悟空",
+        "title": "黑神话：悟空 Black Myth: Wukong",
         "intro": "",
         "poster": "https://res.cloudinary.com/clawvox/image/upload/v1794873189/blog/douban/game/35184766.jpg",
         "pubdate": "",
